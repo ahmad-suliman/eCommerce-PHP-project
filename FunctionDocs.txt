@@ -1,0 +1,79 @@
+                                             /*MAXIMIZE THE SCREEN TO BETTER VEIW*/
+                                             
+                                                                =========================================
+                                                                =                                       =
+                                                                =---------   Functions File   ----------=
+                                                                =                                       =
+                                                                =========================================
+
+** Page Title Function v 1.0 **
+
+    -- this function set page title from pageTitle varibale .
+    -- To Set The Varibale The Function Have $pageTitle Parametar To Get The Value  
+    -- From The Page.
+
+** Get All From Function v 1.0 **
+
+    -- This Function Is A Flexibel Function You Can Use It In All Places.
+    -- The Function Have 6 Paramertars[$faield , $table , $where = NULL , $and = NULL , $order , $ordering = 'ASC'].
+    -- $faield   : Contain The Faields We Need To Selected From table.
+    -- $table    : The Table We Need To Get The Data From It. 
+    -- $where    : The Condition We Need It To Applie Our Idiea & If We Need To Keep It Empty We Can.
+    -- $and      : If We Need To Add Second Condition We Can And We Can Keep It Empty.
+    -- $order    : The Faield We Want To Order By The Data That Come From Table.
+    -- $ordering : The Ordering We Want To Order By The Data That Come From Table ASC Or DESC & If We Keep It Empty We Can.
+
+** check item function v 1.0 **
+
+    -- This Function Return The Number Of Effected Rows From Your Query.
+    -- The Function Have 3 paramertar[$select,$from,$value].
+    -- $select : Contain The Selected Item From Data. 
+    -- $from   : Contain The Table Name We Need To Select Data.
+    -- $value  : Contain The Value Of The Condition To Excute On Data.
+
+** count Item Function v 1.0 **
+
+    -- This Function Count The Rows From The Failed In Table
+    -- The Function Have 2 Parametar[$Faield , $table].
+    -- $Faield  : The Faield We Want To Count It.
+    -- $table : The Table We Want To Count From It.
+     
+** get latest item Function v 1.0 **
+
+    -- This Function Show Us The Last Item We Need Like [user,comment,item]
+    -- The Function Have 4 Parametar[$select,$table,$order,$limit].
+    -- $select : Faild To Select. 
+    -- $table  : The Table We Want To Select From.
+    -- $order  : The Faild We Want To Order By  || DESC.
+    -- $limit  : The Limit Of Data we Want To Show Up ||  5 be default.
+
+** redirect Function v 1.0 **
+
+    -- This Function will Redirect It To The Prives Or Home Page 
+    -- The Function Have 3 Parametar[$theMsg,$link,$time = 3].
+    -- $theMsg : The Message You Want To Show It Before The Redirect.
+    -- $link   : The Link To Redirect To It Depended On [HTTP_REFERER].
+    -- $time   : The Time That Wait Before The Redirect.
+
+** get cat Function v 1.0 **
+
+    -- This Function To Select Every Row In Categories Table.
+    -- The Function Have No Parametar.
+
+** get Item Function  v 3.0 **
+
+    -- This Function To Get Item Form DB Where The Item Has The Same Id In Cat.
+    -- In v 2.0 We Add Where Paramrtar That Will Change The Condition Like We Needed.
+    -- In v 3.0 We Update The Function That We Add Approve Parm If Equal To 1 We Add Some Condition.
+    -- The Function Have 3 Parametar[$where,$value,$approve = NULL].
+    -- $where   : The Faield To Applie The Condition On It.
+    -- $value   : The Value Of The Failed.
+    -- $approve : The Status Of The Condition To Add Some Condition Or Not. 
+  
+** check User Status Function v 1.0 **
+
+    -- This Function Will Check On Regstat In Users Table If The Column Is Equal To Zero That Mean The User Is Not Active And Return The Count Of Effected Rows.
+    -- The Function Have 1 Parametar[$value].
+    -- $value : The Value Of The UserName That Send In Get Or Post Method.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 

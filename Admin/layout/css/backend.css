@@ -1,0 +1,172 @@
+body{
+    background-color: #e5e5e5;
+}
+a:link{
+    text-decoration: none;
+}
+.font {
+    font-size: 50px;
+}
+/* start login admin*/
+.login {
+    width: 300px;
+    margin: 100px auto;
+}
+.login input {
+    margin-bottom:10px;
+    
+}
+.form-control {
+    background-color: #f7f7f7;;
+}
+.login h4 {
+    margin: 15px auto;
+    text-align: center;
+    font-weight: 800;
+    color: #666;
+    font-size: 38px;
+}
+/* end login admin*/
+/*start dashbord page*/
+.card-stat .stat {
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    font-size: 15px;
+}
+.card-stat .stat span{
+    display: block;
+    font-size: 50px;
+}
+.card-stat .st-member{
+    background-color:#3498db ;
+}
+.card-stat .st-pending{
+    background-color:#5b99c3 ;
+}
+.card-stat .st-item{
+    background-color:#1abc9c ;
+}
+.card-stat .st-comment{
+    background-color:#27ae60 ;
+}
+.card-stat span a {
+    color: #fff;
+    text-decoration: none !important;
+}
+.latest {
+    margin-top: 30px;
+}
+.card .card-body  .btn-edit{
+    padding: 1px 10px;
+}
+.latest-user  li {
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+.latest-comments .comment{
+    display: flex;
+} 
+.latest-comments .comment span{
+    position: relative;
+    top: 5px;
+}
+.latest-comments .comment p {
+    flex: 1;
+    margin-left: 50px ;
+    padding: 10px;
+    background-color: #EEE;
+}
+/*end dashbord page*/
+/*start members*/
+.title {
+    margin: 25px auto;
+    text-align: center;
+    font-weight: 800;
+    color: #666;
+    font-size: 58px;
+}
+.main-table {
+    vertical-align: middle;
+}
+.main-table tr td .btn{
+    padding: 1px 15px;
+}
+.main-table tr td img{
+    width: 50px;
+    height: 50px;
+}
+.main-table tr:first-child td  {
+    background-color: rgb(62, 62, 62);
+    color: #fff;
+}
+.main-table  .active{
+    margin-left: 5px;
+}
+
+/*end member*/
+/*start categories*/
+.categories .cat h3{
+    margin: 0 0 10px;
+}
+.categories .cat{
+    padding: 10px;
+    position: relative;
+}
+.categories .cat .button-abs{
+  
+    position: absolute;
+    top: 20px;
+    right: 12px;
+}
+.categories .cat .button-abs .btn {
+    padding: 0px 10px;
+    margin-left: 5px;
+}
+.ord .active{
+    color: #e73c33;
+    font-weight: bold;
+}
+.categories .card .card-body{
+    padding: 0;
+}
+.categories  hr{
+    margin: 0;
+    border: 1px dashed #555;
+}
+.categories .cat:last-of-type ~ hr{
+    display: none;
+    
+}
+.categories .card .card-body .visibilty {
+    color: #d9534c;
+    margin-right: 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.categories .card .card-body .commenting{
+    color: #351414;
+    margin-right: 10px;
+  font-size: 15px;
+  font-weight: bold;
+}
+.categories .card .card-body .advertis{
+    color: #605656;
+    margin-right: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.categories .cat:hover{
+    background-color: #eee;
+}
+.categories .new-btn{
+    margin: 30px 0 ;
+}
+.cat .child-list {
+    margin-left: 10px;
+}
+
+.cat h5 {
+    color: #423f3fed;
+}
+/*end categories*/
